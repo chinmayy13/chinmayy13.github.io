@@ -1,1 +1,1 @@
-(Personal portfolio)[https://chinmayy13.github.io/]
+[Personal portfolio](https://chinmayy13.github.io/)
